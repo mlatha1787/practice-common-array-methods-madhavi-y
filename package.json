@@ -1,0 +1,11 @@
+{
+  "name": "practice-common-array-methods-madhavi-y",
+  "version": "1.0.0",
+  "description": "Small exercise tracking café orders using a 2D array and .length",
+  "main": "orders.js",
+  "scripts": {
+    "start": "node orders.js"
+  },
+  "author": "mlatha1787",
+  "license": "MIT"
+}
